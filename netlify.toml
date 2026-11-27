@@ -1,0 +1,122 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/go/cozy-throw-blanket"
+  to = "https://www.amazon.com/dp/EXAMPLE-cozy-throw-blanket"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/led-fairy-lights"
+  to = "https://www.amazon.com/dp/EXAMPLE-led-fairy-lights"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/ceramic-vase-set"
+  to = "https://www.amazon.com/dp/EXAMPLE-ceramic-vase-set"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/bamboo-storage-baskets"
+  to = "https://www.amazon.com/dp/EXAMPLE-bamboo-storage-baskets"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/vegetable-chopper"
+  to = "https://www.amazon.com/dp/EXAMPLE-vegetable-chopper"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/coffee-mug-set"
+  to = "https://www.amazon.com/dp/EXAMPLE-coffee-mug-set"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/bamboo-desk-organizer"
+  to = "https://www.amazon.com/dp/EXAMPLE-bamboo-desk-organizer"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/under-bed-storage"
+  to = "https://www.amazon.com/dp/EXAMPLE-under-bed-storage"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/rustproof-shower-caddy"
+  to = "https://www.amazon.com/dp/EXAMPLE-rustproof-shower-caddy"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/linen-bedding-set"
+  to = "https://www.amazon.com/dp/EXAMPLE-linen-bedding-set"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/soy-scented-candle"
+  to = "https://www.amazon.com/dp/EXAMPLE-soy-scented-candle"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/floating-wall-shelves"
+  to = "https://www.amazon.com/dp/EXAMPLE-floating-wall-shelves"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/silicone-utensil-set"
+  to = "https://www.amazon.com/dp/EXAMPLE-silicone-utensil-set"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/acrylic-makeup-organizer"
+  to = "https://www.amazon.com/dp/EXAMPLE-acrylic-makeup-organizer"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/cordless-table-lamp"
+  to = "https://www.amazon.com/dp/EXAMPLE-cordless-table-lamp"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/velvet-pillow-covers"
+  to = "https://www.amazon.com/dp/EXAMPLE-velvet-pillow-covers"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/rotating-spice-rack"
+  to = "https://www.amazon.com/dp/EXAMPLE-rotating-spice-rack"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/led-desk-lamp"
+  to = "https://www.amazon.com/dp/EXAMPLE-led-desk-lamp"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/over-door-hooks"
+  to = "https://www.amazon.com/dp/EXAMPLE-over-door-hooks"
+  status = 302
+  force = false
+
+[[redirects]]
+  from = "/go/blackout-curtains"
+  to = "https://www.amazon.com/dp/EXAMPLE-blackout-curtains"
+  status = 302
+  force = false
