@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Everyday Home Finds logo">
+  <rect width="512" height="512" rx="96" fill="#FFF8F5"/>
+  <!-- chimney -->
+  <rect x="352" y="128" width="42" height="88" rx="10" fill="#B87A4E"/>
+  <!-- roof: triangle with rounded joins -->
+  <path d="M256 84 L452 248 L60 248 Z" fill="#B87A4E" stroke="#B87A4E" stroke-width="28" stroke-linejoin="round"/>
+  <!-- house body -->
+  <rect x="118" y="272" width="276" height="172" rx="36" fill="#B87A4E"/>
+  <!-- heart -->
+  <path d="M256 398 C222 366 196 340 196 312 C196 290 212 276 231 276 C242 276 251 282 256 292 C261 282 270 276 281 276 C300 276 316 290 316 312 C316 340 290 366 256 398 Z" fill="#D48C8C"/>
+</svg>
